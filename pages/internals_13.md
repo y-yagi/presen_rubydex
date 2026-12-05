@@ -1,6 +1,6 @@
 # 構成
 
-* RustでRuby拡張ライブラリを書く(最近の)デファクトである[rb-sys](https://github.com/oxidize-rb/rb-sys)と[magnus](https://github.com/matsadler/magnus)は使用していな
+* RustでRuby拡張ライブラリを書く(最近の)デファクトである[rb-sys](https://github.com/oxidize-rb/rb-sys)と[magnus](https://github.com/matsadler/magnus)は使用していない
 * Rubydexでも以前magnusが検討されていた
   * [Investigate how to set up a native extension using Rust #2](https://github.com/Shopify/rubydex/issues/2)
 * ただ、Rubyのバージョンアップや、RubyのC APIの変更への追従に懸念があったとのこと

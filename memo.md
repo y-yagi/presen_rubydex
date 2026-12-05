@@ -8,6 +8,9 @@ Rubydexは随時更新されているため、本資料がどの時点・どこ�
 - 参照コミット: `3135280fc4648f1f15a1b3f1d2e3908d45b74c2d`
   - コミット日時: 2026-11-05 20:02:09 +0000
   - メッセージ: `Merge pull request #1098 from Shopify/dependabot/github_actions/ruby/setup-ruby-1.336.0`
+- 再確認したコミット: `0e267671`(2026-11-30、`Merge pull request #1099 from marcoroth/prism-2.1.0`)
+  - 差分はruby-prism 2.1.0への更新、`map_or_default`へのリファクタ、CI/依存の更新のみで、資料の内容に影響なし
+  - 再確認日: 2026-12-06
 - 動作確認したgemのバージョン: `rubydex 0.4.4`(2026-10-28リリース)
   - mainのREADMEにある`Location#path`は0.4.4には無い(`to_file_path`を使用)
 - 資料作成日: 2026-11-22

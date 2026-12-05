@@ -20,7 +20,7 @@ module Rubydex::Linter::Rules
           next unless ref.location.to_file_path.include?("/app/models/")
 
           add_diagnostic("Model references controller `#{controller.name}`.", ref.location)
-        enIndexingとResolutiond
+        end
       end
     end
   end
