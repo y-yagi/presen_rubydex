@@ -17,5 +17,5 @@ ractor.value
 ```
 
 * スレッドセーフティはRubyではなく、Rust側の`RwLock`で担保している
-  * なので、`freeze`されたグラフでも`index_source`や`resolve`で更新出来る
+  * `freeze`されたグラフでも`index_source`や`resolve`で更新出来る
   * 更新しながら他のRactorから読み込めるようになっている

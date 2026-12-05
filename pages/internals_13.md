@@ -13,4 +13,4 @@
 
 * 結果、RustからC ABIを公開して、C拡張から手動でbindingする方式を採用した
 * C ABIなので、Ruby以外の言語からも使える
-  * 例: Rubyのランタイムに依存しないVS Codeの拡張
+  * Rubyのランタイムに依存しないVS Codeの拡張など

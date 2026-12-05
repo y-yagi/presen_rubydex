@@ -213,7 +213,7 @@ hide: false
 ---
 layout: center
 ---
-# Railsアプリケーションで使えるか
+# Railsアプリケーションでの使い道を考える
 
 ---
 src: ./pages/rails_04.md
